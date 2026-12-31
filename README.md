@@ -1,6 +1,6 @@
 # Sales Performance Dashboard (Excel Final Practical Exam)
 
-**File:** `YourName_ExcelDashboard.xlsx`
+**File:** `ExcelDashboard.xlsx`
 
 ## Objective
 Import, clean, analyse and visualise sales data in an interactive Excel dashboard.
